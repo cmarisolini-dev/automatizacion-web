@@ -1,0 +1,8 @@
+target/
+.idea/
+*.iml
+.vscode/
+*.log
+evidencias/
+.DS_Store
+Thumbs.db
